@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Vargas;Randall;;;
+FN:Randall Vargas
+ORG:Lucvex IA
+TITLE:Consultor Tecnológico Integrador
+TEL;TYPE=CELL,VOICE,PREF:+34654980755
+TEL;TYPE=WORK,VOICE:+34921130296
+EMAIL;TYPE=INTERNET,WORK:randall@lucvex.com
+URL:https://lucvex.com
+ADR;TYPE=WORK:;;;Segovia;;;España
+NOTE:Lucvex IA: empresa de automatización e inteligencia artificial para empresas. Simplifica, automatiza, fluye. +34 654 98 07 55 es el WhatsApp comercial; +34 921 130 296 es Mateo\, el asistente virtual (24 h).
+END:VCARD
